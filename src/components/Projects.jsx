@@ -12,11 +12,11 @@ const Projects = () => {
     demo: "https://food-court-app-delta.vercel.app",
   },
   {
-    title: "Cartify Shop (E-Commerce App)",
+    title: "E-Commerce App",
     description:
       "A modern e-commerce web app built using React.js. Includes add-to-cart functionality, dynamic product listing, and responsive design for seamless shopping.",
-    github: "https://github.com/VannurSwamy32968/Cartify-shop-App.git",
-    demo: "https://cartify-shop-app.vercel.app",
+    github: "https://github.com/VannurSwamy32968/E-Commerce.git",
+    demo: "https://e-commerce-sepia-eta-56.vercel.app/",
   },
  {
   title: "Calculator App",
@@ -32,6 +32,14 @@ const Projects = () => {
 //     // github: "",
 //     // demo: "This is demo of my project", // replace with your actual link
 //   },
+ {
+  title: "UserInterface Shopping",
+  description:
+    "A simple and responsive Ui of Ecommerce shopping application built using React.js.  Deployed on Vercel.",
+  github: "https://github.com/VannurSwamy32968/TimePass-Activity.git",
+  demo: "https://uiactivity.vercel.app/",
+},
+
 
   
 ];

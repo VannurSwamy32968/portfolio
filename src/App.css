@@ -1,6 +1,6 @@
 /* Navbar Styles */
 .nav {
-  background: linear-gradient(90deg, #1e3c72, #2a5298); /* Attractive gradient */
+  background: linear-gradient(90deg, #1e3c72, #2a5298); 
   padding: 10px 20px;
   box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
 }
@@ -28,11 +28,10 @@
 }
 
 .nav .nav-link:hover {
-  color: #ffcc00 !important; /* Yellow highlight */
-  transform: scale(1.05); /* Slight zoom effect */
+  color: #ffcc00 !important; 
+  transform: scale(1.05);
 }
 
-/* Active link effect (optional, if you want active state highlight) */
 .nav .nav-link.active {
   border-bottom: 2px solid #ffcc00;
 }
