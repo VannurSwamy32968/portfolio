@@ -1,7 +1,9 @@
 import React from "react";
 import { Container, Button, Row, Col, Image } from "react-bootstrap";
+import { useNavigate } from "react-router-dom";
 
 const Hero = () => {
+  const navigate = useNavigate()
   return (
     <section
       id="home"
@@ -28,7 +30,7 @@ const Hero = () => {
             <p className="lead">
               Frontend React.js Developer | Backend Capable
             </p>
-            <Button variant="primary" href="/Projects">
+            <Button variant="primary" onClick={()=>navigate("/Projects")}>
               View My Work
             </Button>
           </Col>
